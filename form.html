@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      /* header */
+      .img {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        margin-right: 5px;
+      }
+      .name {
+        margin: 0;
+      }
+      .logo {
+        display: flex;
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+      }
+      .head-container {
+        /* border: 1px solid black; */
+        max-width: 100%;
+        margin: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap; /*  Prevent wrapping */
+        color: #42999e;
+      }
+      .nav {
+        margin-left: 0px;
+      }
+      .nav ul {
+        display: flex;
+        gap: 30px;
+        font-size: 22px;
+        font-weight: 500;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+      }
+      nav ul a:hover,
+      .material-symbols-outlined:hover {
+        color: black;
+      }
+      .btn {
+        margin-left: 0;
+        color: #e7f2f3;
+        font-size: 16px;
+        font-weight: 700;
+        text-transform: uppercase;
+        border-radius: 100px;
+        background: #062628;
+        padding: 10px 35px;
+        border: 1px solid#062628;
+        transition: 0.4s all;
+      }
+      .btn:hover {
+        background: #42999e;
+      }
+
+      a {
+        text-decoration: none;
+        color: #42999e;
+      }
+      .material-symbols-outlined {
+        vertical-align: sub;
+        color: #42999e;
+      }
+
+      /* main sec */
+
+      * {
+        /* box-sizing: content-box;  is default */
+        box-sizing:border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Roboto Condensed", sans-serif;
+      }
+      main {
+        background: url(images/bg.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 30px;
+        font-family: Arial, sans-serif;
+      }
+      ul {
+        list-style: none;
+      }
+      /* Each row */
+      li {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+        margin-bottom: 18px;
+      }
+
+      /* Labels */
+      label {
+        width: 210px;
+        font-size: 19px;
+        font-weight: 600;
+        text-transform: capitalize;
+      }
+
+      i {
+        margin-right: 6px;
+        color: brown;
+      }
+      textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+      /* Inputs & selects */
+      input,
+      select,
+      textarea {
+        width: 100%;
+        font-size: 18px;
+        max-width: 350px;
+        padding: 8px 10px;
+        border: 1px solid #aaa;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+      }
+      /* Radio & checkbox alignment*/
+      input[type="radio"],
+      input[type="checkbox"] {
+        width: auto;
+        margin-right: 5px;
+        margin-left: 10px;
+      } 
+
+      
+      /* Focus animation */
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: none;
+        border-color: #02646b;
+        box-shadow: 0 0 6px rgba(104, 232, 241, 0.5);
+        transform: scale(1.15);
+      }
+
+      form {
+        border: 8px solid rgb(116, 125, 133);
+        width: 100%;
+        max-width: 700px;
+         
+        margin: auto;
+
+        padding: 40px;
+
+        animation: fadeIn 0.8s ease-in-out;
+      }
+
+      li:last-child {
+        justify-content: center;
+      }
+
+      input[type="submit"] {
+        width: 180px;
+        padding: 10px;
+        font-size: large;
+        background: #02646b;
+        color: white;
+        margin-top: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.1s ease;
+      }
+
+      /* Button hover */
+      input[type="submit"]:hover {
+        background: #014e53;
+        /* it moves in y direction */
+        transform: translateY(-5px);
+      }
+    </style>
+  </head>
+  <body>
+    <header id="home">
+      <div class="head-container">
+        <div class="logo">
+          <img class="img" src="images/g8.png" />
+          <h2 class="name">RAMYA K</h2>
+        </div>
+
+        <nav class="nav">
+          <ul>
+            <li>
+              <a href="#home" target="_self"
+                ><span class="material-symbols-outlined">home</span> Home</a
+              >
+            </li>
+            <li>
+              <a href="#about" target="_self"
+                ><span class="material-symbols-outlined">person</span>
+                AboutUs</a
+              >
+            </li>
+            <li>
+              <a href="#skill" target="_parent"
+                ><span class="material-symbols-outlined">engineering</span>
+                Skills</a
+              >
+            </li>
+
+            <li>
+              <a href="#projects" target="_self"
+                ><span class="material-symbols-outlined">work</span> Projects</a
+              >
+            </li>
+
+            <li>
+              <a href="#contact"
+                ><span class="material-symbols-outlined">contacts_product</span>
+                Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <a class="btn" href="#foot-container">Lets Talk</a>
+      </div>
+    </header>
+
+    <main>
+      <h1 style="text-align: center; color: #42999e">Registration Form</h1>
+      <br />
+      <marquee style="color: #393838; font-size: 20px">
+        !!@@ Kindly fill the personal data @@!!</marquee
+      >
+      <br /><br />
+      <form>
+        <ul>
+          <li>
+            <label><i class="fa fa-asterisk"></i>First name:</label>
+            <input type="text" placeholder="Enter your Name" required />
+          </li>
+          <li>
+            <label><i class="fa fa-asterisk"></i>Last name:</label>
+            <input type="text" />
+          </li>
+          <li>
+            <label><i class="fa fa-asterisk"></i>Enter Your Email:</label>
+            <input
+              type="email"
+              pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$"
+              required
+            />
+          </li>
+          <li>
+            <label><i class="fa fa-asterisk"></i>type your password:</label>
+            <input
+              type="password"
+              pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*_=+-]).{8,16}$"
+              title="Must contain at least one lowercase letter, one uppercase letter, one number, one special character, and be between 8 and 16 characters long."
+            />
+          </li>
+          <li>
+            <label>Designation:</label>
+            <input type="text" placeholder="Field Name" required />
+          </li>
+          <li>
+            <label>Enter phone number:</label>
+            <input
+              type="tel"
+              placeholder="123-4567-678"
+              pattern="[0-9]{3}-[0-9]{4}-[0-9]{3}"
+              required
+            />
+          </li>
+          <li><label>DOB:</label> <input type="date" /></li>
+          <!-- <li>
+            <label>Gender:</label> <input type="radio" name="gender" /> Male
+            <input type="radio" name="gender" /> Female
+          </li>
+
+          <li>
+            <label>Nationality:</label> <input type="checkbox" />Indian
+            <input type="checkbox" />NRA<input type="checkbox" />Foreigner
+          </li> -->
+
+          <!-- too space in between options  li->div only displaygap  works  not in between the options-->
+          <li>
+            <label>Gender:</label>
+            <div class="option-group">
+              <label><input type="radio" name="gender" /> Male</label>
+              <label><input type="radio" name="gender" /> Female</label>
+            </div>
+          </li>
+
+          <li>
+            <label>Nationality:</label>
+            <div class="option-group">
+              <label><input type="checkbox" /> Indian</label>
+              <label><input type="checkbox" /> NRA</label>
+              <label><input type="checkbox" /> Foreigner</label>
+            </div>
+          </li>
+          <li>
+            <label>Enter your country:</label>
+            <select>
+              <option>Select Country</option>
+              <option value="India">India</option>
+              <option value="Brazil">Brazil</option>
+              <option value="China">China</option>
+              <option value="Albania">Albania</option>
+              <option value="Algeria">Algeria</option>
+            </select>
+          </li>
+          <li>
+            <label>Enter your State:</label>
+            <select>
+              <option>Select state</option>
+              <option value="AN">Andaman and Nicobar Islands</option>
+              <option value="AP">Andhra Pradesh</option>
+              <option value="AR">Tamil Nadu</option>
+              <option value="AS">Assam</option>
+              <option value="BR">Bihar</option>
+            </select>
+          </li>
+          <li>
+            <label>Enter your city:</label>
+            <select>
+              <option>Select city</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Madurai">Madurai</option>
+              <option value="Chetput">Chetput</option>
+              <option value="Hosur">Hosur</option>
+              <option value="Idappadi">Idappadi</option>
+            </select>
+          </li>
+          <li><label>Url:</label> <input type="url" required /></li>
+          <li><label>time:</label> <input type="time" /></li>
+          <li>
+            <label>share experience:</label>
+            <textarea row="4" col="30" placeholder="Share the experience">
+            </textarea>
+          </li>
+          <li>
+            <input type="submit" value="Submit" />
+          </li>
+        </ul>
+      </form>
+    </main>
+  </body>
+</html>
